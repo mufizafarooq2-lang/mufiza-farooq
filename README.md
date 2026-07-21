@@ -1,4 +1,4 @@
-# mufiza-farooq
+# munifa-farooq
 I am a BSCS student currently in my 1st year, building my foundation in Computer Science and exploring the world of software development.
 
 ### 🛠️ What I am learning right now:
